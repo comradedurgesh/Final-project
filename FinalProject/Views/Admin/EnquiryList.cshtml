@@ -1,0 +1,39 @@
+﻿@using System.Data
+@{
+    ViewBag.Title = "EnquiryList";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="row py-2">
+    <div class="col-sm-12">
+        <p class="fs-3 text-center">All posted Job<b class="text-mycolor">Opening</b></p>
+        <hr class="mx-auto w-30" />
+    </div>
+    <div class="col-sm-12">
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>SR</th>
+                    <th>Name</th>
+                    <th>Mobile</th>
+                    <th>Email</th>
+                    <th>Message</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (DataRow row in ViewBag.opening.Rows)
+                {
+                    <tr>
+                        <td>1</td>
+                        <td>@row["name"]</td>
+                        <td>@row["mobile"]</td>
+                        <td>@row["email"]</td>
+                        <td>@row["message"]</td>
+                        <td>@row["enqdate"]</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+

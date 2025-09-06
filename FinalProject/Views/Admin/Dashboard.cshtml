@@ -1,0 +1,113 @@
+﻿
+@{
+    ViewBag.Title = "Dashboard";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container-fluid">
+    <div class="row py-2">
+        <p class="fs-3 text-center">Welcome to <b> Dashboard</b></p>
+        <div class="col-sm-8 mx-auto">
+            <div class="row py-3">
+                <!--Card start-->
+                <div class="col-sm-4" id="dashcol">
+                    <a href="/admin/addopening">
+                        <div class="card mx-auto shadow-lg border border-0 rounded-2 dashcard">
+                            <div class="text-center dashdiv"><i class="fa-solid fa-plus dashic" style="background-color:#FFCCBC"></i></div>
+                            <h4 class="text-center mb-5">Add Opening</h4>
+                        </div>
+                    </a>
+                </div>
+                <!--Card End-->
+                <!--Card start-->
+                <div class="col-sm-4" id="dashcol">
+                    <a href="/admin/applicationdetails">
+                        <div class="card mx-auto shadow-lg border border-0 rounded-2 dashcard">
+                            <div class="text-center dashdiv"><i class="fa-solid fa-file dashic" style="background-color:#FFCCBC"></i></div>
+                            <h4 class="text-center mb-5">Application Details</h4>
+                        </div>
+                    </a>
+                </div>
+                <!--Card End-->
+                <!--Card start-->
+                <div class="col-sm-4" id="dashcol">
+                    <a href="/admin/emplist">
+                        <div class="card mx-auto shadow-lg border border-0 rounded-2 dashcard">
+                            <div class="text-center dashdiv"><i class="fa-solid fa-list-ol dashic" style="background-color:#FFCCBC"></i></div>
+                            <h4 class="text-center mb-5">Employee List</h4>
+                        </div>
+                    </a>
+                </div>
+                <!--Card End-->
+            </div>
+            <div class="row py-3">
+                <!--Card start-->
+                <div class="col-sm-4" id="dashcol">
+                    <a href="/admin/leaveapplication">
+                        <div class="card mx-auto shadow-lg border border-0 rounded-2 dashcard">
+                            <div class="text-center dashdiv"><i class="fa-solid fa-file-word dashic" style="background-color:#FFCCBC"></i></div>
+                            <h4 class="text-center mb-5">Leave Application</h4>
+                        </div>
+                    </a>
+                </div>
+                <!--Card End-->
+                <!--Card start-->
+                <div class="col-sm-4" id="dashcol">
+                    <a href="/admin/salaryslip">
+                        <div class="card mx-auto shadow-lg border border-0 rounded-2 dashcard">
+                            <div class="text-center dashdiv"><i class="fa-solid fa-receipt dashic" style="background-color:#FFCCBC"></i></div>
+                            <h4 class="text-center  mb-5">Employee Attendance Report</h4>
+                        </div>
+                    </a>
+                </div>
+                <!--Card End-->
+                <!--Card start-->
+                <div class="col-sm-4" id="dashcol">
+                    <a href="/admin/OpeningList">
+                        <div class="card mx-auto shadow-lg border border-0 rounded-2 dashcard">
+                            <div class="text-center dashdiv"><i class="fa-solid fa-receipt dashic" style="background-color:#FFCCBC"></i></div>
+                            <h4 class="text-center  mb-5">Opening List</h4>
+                        </div>
+                    </a>
+                </div>
+                <!--Card End-->
+
+            </div>
+            <div>
+                <div class="row py-3">
+                    <!--Card start-->
+                    <div class="col-sm-4" id="dashcol">
+                        <a href="/admin/enquirylist">
+                            <div class="card mx-auto shadow-lg border border-0 rounded-2 dashcard">
+                                <div class="text-center dashdiv"><i class="fa-solid fa-file-word dashic" style="background-color:#FFCCBC"></i></div>
+                                <h4 class="text-center mb-5">All Enquiries</h4>
+                            </div>
+                        </a>
+                    </div>
+                    <!--Card End-->
+                    <!--Card start-->
+                    <div class="col-sm-4" id="dashcol">
+                        <a href="/admin/changepassword">
+                            <div class="card mx-auto shadow-lg border border-0 rounded-2 dashcard">
+                                <div class="text-center dashdiv"><i class="fa-solid fa-receipt dashic" style="background-color:#FFCCBC"></i></div>
+                                <h4 class="text-center mb-5">Change Password</h4>
+                            </div>
+                        </a>
+                    </div>
+                    <!--Card End-->
+                    <!--Card start-->
+                    <div class="col-sm-4" id="dashcol">
+                        <a href="/admin/logout">
+                            <div class="card mx-auto shadow-lg border border-0 rounded-2 dashcard">
+                                <div class="text-center dashdiv"><i class="fa-solid fa-arrow-right-from-bracket dashic" style="background-color:#FFCCBC"></i></div>
+                                <h4 class="text-center mb-5">Logout</h4>
+                            </div>
+                        </a>
+                    </div>
+                    <!--Card End-->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

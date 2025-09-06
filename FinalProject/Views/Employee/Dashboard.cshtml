@@ -1,0 +1,85 @@
+﻿
+
+@{
+    ViewBag.Title = "Dashboard";
+    Layout = "~/Views/Shared/_EmployeeLayout.cshtml";
+}
+
+<div class="container-fluid">
+    <div class="row py-2">
+        @*start heading*@
+        <p class="fs-3 text-center">
+            Welcome to <b class="text-mycolor"> Employee Dashboard</b><br />
+            <span class="fs-5">Example text to build on the card title</span>
+            <hr class="w-25 mx-auto" />
+        </p>
+        @*End Heading*@
+        <div class="col-sm-8 mx-auto">
+            <div class="row py-3">
+                <!--Card start-->
+                <div class="col-sm-4" id="dashcol">
+                    <a href="/employee/attendence">
+                        <div class="card mx-auto shadow-lg border border-0  rounded-2 dashcard">
+                            <div class="text-center dashdiv"><i class="fa-solid fa-plus dashic" style="background-color:#FFCCBC"></i></div>
+                            <h4 class="text-center mb-5">Mark Attendence</h4>
+                        </div>
+                    </a>
+                </div>
+                <!--Card End-->
+                <!--Card start-->
+                <div class="col-sm-4" id="dashcol">
+                    <a href="/employee/leaveapplication">
+                        <div class="card mx-auto shadow-lg border border-0  rounded-2 dashcard ">
+                            <div class="text-center dashdiv"><i class="fa-solid fa-file dashic" style="background-color:#FFCCBC"></i></div>
+                            <h4 class="text-center mb-5">Apply for Leave</h4>
+                        </div>
+                    </a>
+                </div>
+                <!--Card End-->
+                <!--Card start-->
+                <div class="col-sm-4" id="dashcol">
+                    <a href="/employee/leaveapplicationstatus">
+                        <div class="card mx-auto shadow-lg border border-0 rounded-2 dashcard">
+                            <div class="text-center dashdiv"><i class="fa-solid fa-list-ol dashic" style="background-color:#FFCCBC"></i></div>
+                            <h4 class="text-center  mb-5">Leave Status</h4>
+                        </div>
+                    </a>
+                </div>
+                <!--Card End-->
+            </div>
+            <div class="row py-3">
+                <!--Card start-->
+                <div class="col-sm-4" id="dashcol">
+                    <a href="/employee/myprofile">
+                        <div class="card mx-auto shadow-lg border border-0 rounded-2 dashcard">
+                            <div class="text-center dashdiv"><i class="fa-solid fa-file-word dashic" style="background-color:#FFCCBC"></i></div>
+                            <h4 class="text-center mb-5">My Profile</h4>
+                        </div>
+                    </a>
+                </div>
+                <!--Card End-->
+                <!--Card start-->
+                <div class="col-sm-4" id="dashcol">
+                    <a href="/employee/changepassword">
+                        <div class="card mx-auto shadow-lg border border-0 rounded-2 dashcard">
+                            <div class="text-center dashdiv"><i class="fa-solid fa-receipt dashic" style="background-color:#FFCCBC"></i></div>
+                            <h4 class="text-center  mb-5">Change Password</h4>
+                        </div>
+                    </a>
+                </div>
+                <!--Card End-->
+                <!--Card start-->
+                <div class="col-sm-4" id="dashcol">
+                    <a href="/employee/logout">
+                        <div class="card mx-auto shadow-lg border border-0 rounded-2 dashcard">
+                            <div class="text-center dashdiv"><i class="fa-solid fa-receipt dashic" style="background-color:#FFCCBC"></i></div>
+                            <h4 class="text-center mb-5">Logout</h4>
+                        </div>
+                    </a>
+                </div>
+                <!--Card End-->
+            </div>
+        </div>
+    </div>
+</div>
+

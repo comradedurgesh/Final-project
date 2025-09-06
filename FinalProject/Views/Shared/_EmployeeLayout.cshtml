@@ -1,0 +1,135 @@
+﻿
+<!DOCTYPE html>
+@if (Session["emp"]==null)
+            {
+                <script>
+                    alert('Login first');
+                    location.href ='/home/emplogin'
+                </script>
+            }
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/Content/css/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/css/all.css" rel="stylesheet" />
+    <script src="~/Content/js/bootstrap.bundle.js"></script>
+
+    <style>
+        .ic {
+            font-size: 15px;
+            height: 30px;
+            width: 30px;
+            text-align: center;
+            line-height: 30px;
+            border: 1px solid #FF6D00;
+            color: #FF6D00;
+            transition: .5s;
+        }
+
+        .bg-mycolor {
+            background: #FF6D00;
+        }
+
+        .text-mycolor {
+            color: #FF6D00 !important;
+        }
+
+        .dashdiv {
+            margin-top: 40px;
+            margin-bottom: 30px;
+        }
+
+        .dashic {
+            height: 55px;
+            width: 55px;
+            border-radius: 8px;
+            border: 1px solid grey;
+            padding: 5px;
+            line-height: 45px;
+            font-size: 28px;
+        }
+
+        #dashcol a {
+            text-decoration: none;
+        }
+
+        .dashcard:hover {
+            transform: scale(1.1);
+            transition: 2s;
+        }
+
+        .dashcard {
+            transition: 2s;
+        }
+    </style>
+</head>
+ <body>
+    <!--Start header-->
+    <div class="row header shadow-lg mb-5" style="border-bottom:5px solid #FF6D00; background:#ff6a000e;">
+        <div class="col-sm-10 mx-auto">
+            <div class="row py-3">
+                <div class="col-sm-3 fs-2">
+                    HIRE<b class="text-mycolor">NEXT <i class="fa-solid fa-graduation-cap"></i></b>
+                </div>
+                <div class="col-sm-3">
+                    <b><i class="fa-solid fa-phone ic"></i>Call Us</b>: <br />0123456789 | 123456987
+                </div>
+                <div class="col-sm-3">
+                    <b><i class="fa-solid fa-envelope ic"></i>Mail Us</b>: <br />durgesh@gmail.com
+                </div>
+                <div class="col-sm-3 pt-1 text-end ">
+                    <b> @Session["emp"]</b>
+                    <i data-bs-toggle="offcanvas" data-bs-target="#offcanvasScrolling" aria-controls="offcanvasScrolling" class="fa-solid fa-bars fs-3 ps-3"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--End Header-->
+    <!--start menu-->
+
+
+    <div class="offcanvas offcanvas-start" data-bs-scroll="true" data-bs-backdrop="false" tabindex="-1" id="offcanvasScrolling" aria-labelledby="offcanvasScrollingLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasScrollingLabel">Hire <b class="text-mycolor">Next</b></h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="list-group border border-0">
+                <li class="list-group-item border-0">
+                    <a href="/employee/dashboard" style="text-decoration:none; color:black"><i class="fa-solid fa-bars"></i> Dashboard</a>
+                </li>
+                <li class="list-group-item border-0">
+                    <a href="/employee/attendence" style="text-decoration:none; color:black"><i class="fa-solid fa-bars"></i> Mark Attendence</a>
+                </li>
+                <li class="list-group-item border-0">
+                    <a href="/employee/leaveapplication" style="text-decoration:none; color:black"><i class="fa-solid fa-bars"></i> Apply for Leave</a>
+                </li>
+                <li class="list-group-item border-0">
+                    <a href="/employee/leaveapplicationstatus" style="text-decoration:none; color:black"><i class="fa-solid fa-bars"></i> Leave Status</a>
+                </li>
+                <li class="list-group-item border-0">
+                    <a href="/employee/myprofile" style="text-decoration:none; color:black"><i class="fa-solid fa-bars"></i> My Profile</a>
+                </li>
+                <li class="list-group-item border-0">
+                    <a href="/employee/changepassword" style="text-decoration:none; color:black"><i class="fa-solid fa-bars"></i> Change Password</a>
+                </li>
+                <li class="list-group-item border-0">
+                    <a href="/employee/logout" style="text-decoration:none; color:black"><i class="fa-solid fa-bars"></i> Logout</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <!--End menu-->
+    <div style="min-height:600px;">
+        @RenderBody()
+    </div>
+    <div class="row bfooter bg-dark text-light text-center border-top border-light pt-3">
+        <div class="col-sm-6">Developed By:-<b class="text-mycolor"> Er. Durgesh Gupta</b></div>
+        <div class="col-sm-6">
+            Copyright &copy; To:-<b class="text-mycolor">  Technology Pvt Ltd</b>
+        </div>
+    </div>
+ </body>
+</html>

@@ -1,0 +1,269 @@
+﻿<!DOCTYPE html>
+
+<html>
+ <head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/Content/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/Content/css/all.css" rel="stylesheet" />
+    <script src="~/Content/js/bootstrap.bundle.js"></script>
+    <style>
+        .bg-mycolor {
+           background:#FF6D00;
+        }
+        .text-mycolor {
+            color: #FF6D00 !important;
+        }
+        .header{
+            min-height:50px;
+            padding-top:10px;
+        }
+        .ic {
+            font-size: 15px;
+            height: 30px;
+            width: 30px;
+            text-align: center;
+            line-height: 30px;
+            border: 1px solid #FF6D00;
+            color: #FF6D00;
+            transition:.5s;
+        }
+        #menu ul li a{
+            color:white;
+            font-size:18px;
+        }
+        .sliderimg{
+            height:500px;
+        }
+        .servicesimg{
+            height:150px;
+        }
+        .servicescard:hover{
+            transform:scale(1.1);
+            transition:2s;
+        }
+        .servicesscard {
+            transition: 2s;
+        }
+        .ufooter{
+            min-height:200px;
+        }
+        .bfooter{
+            height:50px;
+        }
+        .fact{
+            min-height:250px;
+        }
+        .gallery {
+            min-height: 300px;
+        }
+        .team {
+            min-height: 300px;
+        }
+        .factic{
+            height:80px;
+            width:80px;
+            border:1px solid grey;
+            border-radius:50%;
+            font-size:40px;
+            line-height:70px;
+            transition:2s;
+            padding:5px;
+            text-align:center;
+        }
+         .factic:hover {
+                background: #FF1744;
+                color:white;
+                transition: 2s;
+         }
+         .imgpic{
+             height:200px;
+         }
+         .webtext{
+             font-size:15px;
+
+         }
+         .txtname{
+             line-height:50px;
+         }
+        .login {
+            margin-top: 100px;
+            margin-bottom: 100px;
+        }
+        .teaming{
+            height:350px;
+        }
+        .imgservice{
+            height:120px;
+        }
+        .serviceic {
+            font-size: 12px;
+            color: #ff0000!important;
+        }
+        .directorimg {
+            height: 350px;
+        }
+        .userimg{
+            height:120px;
+            width:120px;
+            border-radius:50%;
+            border:1px solid black;
+        }
+        .ic:hover{
+            transform:rotate(360deg);
+            transition:.5s;
+            background:#FF6D00;
+            color:white;
+        }
+    </style>
+</head>
+  <body>
+      <div>
+          <div>
+              <div class="container-fluid">
+                  <!------Start Header-->
+                  <div class="row header">
+                      <div class="col-sm-10 mx-auto">
+                          <div class="row py-3">
+                              <div class="col-sm-3 fs-2">
+                                  HIRE<b class="text-mycolor">NEXT<i class="fa-solid fa-graduation-cap"></i></b>
+                              </div>
+                              <div class="col-sm-3">
+                                  <b><i class="fa-solid fa-phone ic"></i> Call Us</b> : <br/> 0123456789 | 123256579
+                              </div>
+                              <div class="col-sm-3">
+                                  <b><i class="fa-solid fa-envelope ic"></i> Mail Us Us</b> : <br /> durgesh@gmail.com | temp@gmail.com
+                              </div>
+                              <div class="col-sm-3 pt-3 text-end">
+                                  <i class="fa-brands fa-facebook-square ic"></i>
+                                  <i class="fa-brands fa-youtube-square ic"></i>
+                                  <i class="fa-brands fa-instagram-square ic"></i>
+                                  <i class="fa-brands fa-linkedin-in ic"></i>
+                              </div>
+                          </div>
+                      </div>
+                      
+                  </div>
+                  <!------End Header-->
+                  <!------Start Menu-->
+                  <div class="row bg-mycolor shadow-lg">
+                      <div class="col-sm-10 mx-auto p-0">
+                          <nav class="navbar navbar-expand-lg ">
+                              <div class="container-fluid">
+                                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                                      <span class="navbar-toggler-icon"></span>
+                                  </button>
+                                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                      <div id="menu" class="mx-auto">
+                                          <div>
+                                              <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                                                  <li class="nav-item">
+                                                      <a class="nav-link active" aria-current="page" href="/home/index"><i class="fa-solid fa-house"></i>Home</a>
+                                                  </li>
+                                                  <li class="nav-item">
+                                                      <a class="nav-link" href="/home/about"><i class="fa-solid fa-circle-user"></i>About Us</a>
+                                                  </li>
+                                                  <li class="nav-item">
+                                                      <a class="nav-link" href="/home/services"><i class="fa-solid fa-circle-user"></i>Services</a>
+                                                  </li>
+                                                  <li class="nav-item">
+                                                      <a class="nav-link" href="/home/Contact"><i class="fa-solid fa-mobile-phone"></i>Contact Us</a>
+                                                  </li>
+                                                  <li class="nav-item">
+                                                      <a class="nav-link" href="/home/team"><i class="fa-solid fa-people-group"></i>Our Team</a>
+                                                  </li>
+                                                  <li class="nav-item">
+                                                      <a class="nav-link" href="/home/opening"><i class="fa-solid fa-toolbox"></i>Current Opening</a>
+                                                  </li>
+
+                                                  <li class="nav-item">
+                                                      <a class="nav-link" href="/home/apply"><i class="fa-solid fa-file-image"></i>Apply for Job</a>
+                                                  </li>
+                                                  <li class="nav-item dropdown">
+                                                      <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Login</a>
+
+
+                                                      <ul class="dropdown-menu">
+                                                          <li><a class="dropdown-item text-mycolor" href="/home/login">Admin Login</a></li>
+                                                          <li><a class="dropdown-item text-mycolor" href="/home/emplogin">Employee Login</a></li>
+                                                      </ul>
+                                                  </li>
+                                                  <li class="nav-item">
+                                                      <a class="nav-link" href="/home/application">My Application</a>
+                                                  </li>
+                                              </ul>
+                                          </div>
+                                      </div>
+
+                                  </div>
+                              </div>
+
+                          </nav>
+                      </div>
+
+                  </div>
+
+
+              </div>
+          </div>
+      </div>
+      <div style="min-height:500px;">
+          @RenderBody()
+      </div>
+    
+    <!----uFooter Start-->
+        <div class="container-fluid bg-dark">
+            <div class="row ufooter">
+                <div class="col-sm-10 mx-auto">
+                    <div class="row">
+                        <div class="col-sm-3 p-3 text-light">
+                            <p class="fs-5 ">Contact Address</p>
+                            <p>Sec-5 Rahim Nagar Mahanagar Lucknow 226022</p><br />
+                            <span><i class="fa-solid fa-phone"></i>+91-123456789 </span><br />
+                            <span><i class="fa-solid fa-phone"></i>+91-123456789 </span><br />
+                            <span><i class="fa-solid fa-envelope"></i>durgesh@gmail.com </span><br />
+                            <i class="fa-brands fa-facebook-square ic"></i>
+                            <i class="fa-brands fa-instagram-square ic"></i>
+                            <i class="fa-brands fa-whatsapp-square ic"></i>
+                            <i class="fa-brands fa-twitter-square ic"></i>
+                            <i class="fa-brands fa-whatsapp-square ic"></i>
+                        </div>
+                        <div class="col-sm-3 p-3 text-light">
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i><a href="/home/index" class="fhover">Home</a></p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i><a href="/home/index" class="fhover">About Us</a></p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i><a href="/home/index" class="fhover">Services</a></p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i><a href="/home/index" class="fhover">Team</a></p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i><a href="/home/index" class="fhover">Gallery</a></p>
+                        </div>
+                        <div class="col-sm-3 p-3 text-light">
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i><a href="/home/index" class="fhover">Home</a></p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i><a href="/home/index" class="fhover">About Us</a></p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i><a href="/home/index" class="fhover">Services</a></p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i><a href="/home/index" class="fhover">Team</a></p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i><a href="/home/index" class="fhover">Gallery</a></p>
+                        </div>
+                        <div class="col-sm-3 p-3 text-light">
+                            <p class="fs-5">About Website</p>
+                            <p class="webtext">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+    <!----uFooter end-->
+    <!---bFooter start---->
+    <div class="container-fluid">
+        <div class="row bg-dark bfooter text-light text-center border border-top border-light py-3">
+            <div class="col-sm-6">Developed By : <b class="text-mycolor">Er. Durgesh Gupta</b></div>
+            <div class="col-sm-6">
+                Copyright &copy; To : <b class="text-mycolor">Techpile Technology Pvt. Ltd.</b>
+            </div>
+            
+        </div>
+    </div>
+    <!--bFooter end->-->
+
+ </body>
+</html>

@@ -1,0 +1,208 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_GeneralLayout.cshtml";
+}
+
+    <div class="container-fluid">
+        <!-----Start slider-->
+        <div class="row slider">
+            <div class="col-sm-12 p-0">
+                <div id="carouselExample" class="carousel slide">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="~/Content/image/1.svg.jpg" class="d-block w-100 img-fluid sliderimg" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="~/Content/image/aa.svg.jpg" class="d-block w-100 img-fluid sliderimg" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="~/Content/image/scro.jpg" class="d-block w-100 img-fluid sliderimg " alt="...">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!---End Slider-->
+        <!---Srart About Us-->
+        <div class="row py-3" style="background:#ff6a000e; text-align:justify;">
+            <div class="col-sm-10 mx-auto">
+                <div class="row py-3">
+                    <div class="col-sm-6 p-2">
+                        <p class="fs-3">About <b class="text-mycolor">Us</b></p>
+                        <p>
+                            Hi, I'm Durgesh Kumar Gupta, a passionate Web Developer and Full Stack Developer dedicated to building fast, responsive, and user-friendly web applications. With experience in both front-end and back-end technologies, I turn ideas into reality by creating robust digital solutions.
+
+                            I specialize in designing clean, modern, and scalable websites that not only look great but also perform seamlessly across all devices.
+                        </p>
+                        <p>
+                            We are a creative web development team with a passion for building digital experiences that make a difference. From small businesses to personal brands, we help people grow online through powerful, user-friendly, and visually stunning websites.
+
+                            With a strong command over both front-end and back-end technologies, we offer full-stack development solutions that are customized to your goals. We blend design and development to create websites that don’t just look good, but also perform seamlessly.
+
+                            Our front-end skills include HTML5, CSS3, JavaScript, and modern frameworks like React, Bootstrap, and Tailwind CSS, allowing us to build responsive, mobile-friendly interfaces. On the back end, we work with Node.js, Express.js, PHP, and ASP.NET, enabling us to build fast, secure, and scalable web applications.
+
+                            We are also experienced with MySQL, MongoDB, SQL Server, and Firebase for data management, and use tools like Git, GitHub, and Postman to maintain clean code and effective collaboration. Our deployment stack includes Netlify, Vercel, Heroku, and Azure, so your site is always online and optimized.
+                        </p>
+                        <p>Hello, My name is Durgesh and I am from Lucknow.</p>
+                        <a class="btn btn-danger">Read More</a>
+                    </div>
+                    <div class="col-sm-6 px-4 py-2">
+                        <img src="~/Content/image/aboutus.jpg.jpg" style="max-height:550px;" />
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!----End About Us-->
+        <!---Start services-->
+        <div class="row py-2">
+            @*start heading*@
+            <p class="fs-3 text-center">Our <b class="text-mycolor">Services</b><br />
+            <span class="fs-5">To Explore our services & Empowering Teams through Technology</span>
+            <hr  class="w-25 mx-auto"/>
+            </p>
+            @*End Heading*@
+            <div class="col-sm-10 mx-auto">
+                <div class="row py-3">
+                    <div class="col-sm-3">
+                        <div class="card mx-auto shadow-lg p-2  border border-0 servicescard">
+                            <img src="~/Content/image/2.svg.jpg" class="card-img-top img-fluid servicesimg" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Role-Based Task & Project Management System</h5>
+                                <p class="card-text">
+                                    Organize team responsibilities with intelligent task distribution, deadline alerts, and visual boards like Kanban or Gantt for clear execution.
+                                </p>
+                                <a href="#" class="btn btn-danger">Know More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="card mx-auto shadow-lg p-2  border border-0 servicescard">
+                            <img src="~/Content/image/2.svg.jpg" class="card-img-top img-fluid servicesimg" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    Advanced Workforce Analytics & Insightful Reporting
+                                </h5>
+                                <p class="card-text">
+                                    Transform raw data into actionable insights with custom HR dashboards and detailed reports to support smart, data-driven workforce planning.
+                                </p>
+                                <a href="#" class="btn btn-danger">Know More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="card mx-auto shadow-lg p-2  border border-0 servicescard">
+                            <img src="~/Content/image/2.svg.jpg" class="card-img-top img-fluid servicesimg" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    Learning & Development Module
+                                </h5>
+                                <p class="card-text">
+                                    Offer training programs and encourage skill development through a centralized digital learning and certification system.
+                                </p>
+                                <a href="#" class="btn btn-danger">Know More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="card mx-auto shadow-lg p-2  border border-0 servicescard">
+                            <img src="~/Content/image/2.svg.jpg" class="card-img-top img-fluid servicesimg" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Smart Recruitment & Seamless Onboarding Automation</h5>
+                                <p class="card-text">
+                                    Simplify your hiring journey by automating job posting, candidate tracking, onboarding workflows, and document handling—all in one system.
+                                </p>
+                                <a href="#" class="btn btn-danger">Know More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!---End services-->
+        <!--facts start-->
+        <div class="row py-5 fact" style="background:#ff6a000e; text-align:justify;">
+            <p class="fs-3 text-center">
+                Top <b class="text-mycolor">Facts</b><br />
+                <span class="fs-5">Achievements Worth Sharing.</span>
+                <hr class="w-25 mx-auto" />
+            </p>
+            <div class="col-sm-10 mx-auto">
+                <div class="row py-3">
+                    <div class="col-sm-4">
+                        <div class="mx-auto factic"><i class="fa-solid fa-book-open"></i></div>
+                        <h3 class="text-center mt-2">
+                            100+ Websites Designed
+                        </h3>
+                        <p class="text-center">
+                            We’ve crafted over 100 responsive, SEO-friendly, and user-focused websites for businesses across industries—startups, e-commerce, and corporate brands.
+                        </p>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="mx-auto factic"><i class=" fa-solid fa-book-open"></i></div>
+                        <h3 class="text-center mt-2">
+                            95% Client Satisfaction Rate
+                        </h3>
+                        <p class="text-center">
+                            Client feedback consistently highlights our attention to detail, Enhance webpage, modern UI/UX practices, and fast project delivery.
+                        </p>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="mx-auto factic"><i class=" fa-solid fa-book-open"></i></div>
+                        <h3 class="text-center mt-2">5+ Years of Experience</h3>
+                        <p class="text-center">
+                            Our team brings over five years of hands-on experience in designing clean, modern, and high-performing websites using the latest technologies.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!---facts end-->
+        <!--Gallery Start-->
+        <div class="row py-2 gallery">
+            @*start heading*@
+            <p class="fs-3 text-center">
+                Interior <b class="text-mycolor">Gallery</b><br />
+            <span class="fs-5">See What We've Built Project Gallery</span>
+                <hr class="w-25 mx-auto" />
+            </p>
+            @*End Heading*@
+            <div class="col-sm-10 mx-auto">
+                <div class="row py-3">
+                    <div class="col-sm-4 p-2">
+                        <img src="~/Content/image/office.jpeg" class="img-thumbnail imgpic w-100" />
+                    </div>
+                    <div class="col-sm-4 p-2">
+                        <img src="~/Content/image/fact1.jpg"  class="img-thumbnail imgpic w-100" />
+                    </div>
+                    <div class="col-sm-4 p-2">
+                        <img src="~/Content/image/fact2.jpg" class="img-thumbnail imgpic w-100" />
+                    </div>
+                </div>
+                <div class="row py-3">
+                    <div class="col-sm-4 p-2">
+                        <img src="~/Content/image/fact3.jpg" class="img-thumbnail imgpic w-100" />
+                    </div>
+                    <div class="col-sm-4 p-2">
+                        <img src="~/Content/image/office1.jpeg" class="img-thumbnail imgpic w-100" />
+                    </div>
+                    <div class="col-sm-4 p-2">
+                        <img src="~/Content/image/office2.jpeg" class="img-thumbnail imgpic w-100" />
+                    </div>
+                </div>
+
+            </div>
+    </div>
+        <!--Gallery End-->
+
+
+
+

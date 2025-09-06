@@ -1,0 +1,50 @@
+﻿@using System.Data
+@{
+    ViewBag.Title = "Emplist";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container-fluid">
+    <div class="row py-2">
+        <div class="col-sm-12">
+            <p class="fs-3 text-center">All Employee <b class="text-mycolor">List</b></p>
+            <hr class="mx-auto w-30" />
+            <div class="row">
+                <div class="col-sm-10 mx-auto mt-2">
+                    <div class="row">
+                        @foreach (DataRow row in ViewBag.employee.Rows)
+                         {
+                            <!--Employee card Starts-->
+                            <div class="col-sm-3 shadow p-3 mb-5 bg-white rounded">
+                                <div class="card">
+                                    <img src="~/Content/profile/@row["picture"]" class="card-img-top img-fluid " style="height:200px;width:300px;">
+                                    <div class="card-body">
+                                        <h5 class="card-title">@row["name"]</h5>
+                                        <p class="card-text">
+                                            <i class="fa-solid fa-envelope"></i>@row["emailid"]<br />
+                                            <span>
+                                               <div>
+                                                    <small class="text-secondary">
+                                                        <i class="fa-solid fa-phone"></i>@row["mobno"]<br />
+                                                        <i class="fa-solid fa-person"></i>@row["gender"]<br />
+                                                        <i class="fa-solid fa-money-bill-1"></i>@row["salary"]<br />
+                                                        <i class="fa-solid fa-money-bill-1"></i>@row["address"] <br />
+                                                        Experience : @row["exp"]<br />
+                                                        Qualification : @row["qualification"]
+                                                    </small>
+                                               </div>
+                                            </span>
+                                            <a href="~/Content/resume/@row["resume"]"><span class="badge bg-danger">Download Resume</span></a>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                         }
+                        <!--Employee card end-->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

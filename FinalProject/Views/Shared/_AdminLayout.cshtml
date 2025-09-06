@@ -1,0 +1,135 @@
+﻿<!DOCTYPE html>
+@if (Session["admin"]==null)
+            {
+                <script>
+                    alert('Login First');
+                    location.href='/home/login'
+                </script>
+            }
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/Content/css/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/css/all.css" rel="stylesheet" />
+    <script src="~/Content/js/bootstrap.bundle.js"></script>
+    <style>
+        .bg-mycolor {
+            background: #EF6C00;
+        }
+
+        .text-mycolor {
+            color: #FF1744 !important;
+        }
+
+        .dashdiv {
+            margin-top: 40px;
+            margin-bottom: 30px;
+        }
+
+        .dashic {
+            height: 55px;
+            width: 55px;
+            border-radius: 8px;
+            border: 1px solid grey;
+            padding: 5px;
+            line-height: 45px;
+            font-size: 28px;
+        }
+
+        #dashcol a {
+            text-decoration: none;
+        }
+
+        .dashcard:hover {
+            transform: scale(1.1);
+            transition: 2s;
+        }
+
+        .dashcard {
+            transition: 2s;
+        }
+    </style>
+</head>
+  <body>
+      <!------Start Header-->
+      <div class="row header shadow-lg" style="border-bottom:5px solid #FF6D00;background: #ff6a000e; ">
+          <div class="col-sm-10 mx-auto">
+              <div class="row py-3">
+                  <div class="col-sm-3 fs-2">
+                      HIRE<b class="text-mycolor">NEXT<i class="fa-solid fa-graduation-cap"></i></b>
+                  </div>
+                  <div class="col-sm-3">
+                      <b><i class="fa-solid fa-phone ic"></i> Call Us</b> : <br /> 0123456789 | 123256579
+                  </div>
+                  <div class="col-sm-3">
+                      <b><i class="fa-solid fa-envelope ic"></i> Mail Us Us</b> : <br /> temp@gmail.com | temporary@gmail.com
+                  </div>
+                  <div class="col-sm-3 pt-2 text-end">
+                      <br />
+                      @*<b> @Session["emp"]</b>*@
+                      <i data-bs-toggle="offcanvas" data-bs-target="#offcanvasScrolling" aria-controls="offcanvasScrolling" class="fa-solid fa-bars fs-3 ps-3"></i>
+
+                  </div>
+              </div>
+          </div>
+
+      </div>
+      <!--End Header-->
+      @*Start Menu*@
+      
+
+      <div class="offcanvas offcanvas-start" data-bs-scroll="true" data-bs-backdrop="false" tabindex="-1" id="offcanvasScrolling" aria-labelledby="offcanvasScrollingLabel">
+          <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasScrollingLabel">HIRE<b class="text-mycolor">NEXT</b></h5>
+              <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+              <ul class="list-group border-0">
+                  <li class="list-group-item border-0">
+                      <a style="text-decoration:none; color:black;" href="/admin/addopening"><i class="fa-solid fa-bars"></i>Addopening</a>
+                  </li>
+                  <li class="list-group-item border-0">
+                      <a style="text-decoration:none; color:black;" href="/admin/applicationdetails"><i class="fa-solid fa-bars"></i>Application Details</a>
+                  </li>
+                  <li class="list-group-item border-0">
+                      <a style="text-decoration:none; color:black;" href="/admin/emplist"><i class="fa-solid fa-bars"></i>Employee List</a>
+                  </li>
+                  <li class="list-group-item border-0">
+                      <a style="text-decoration:none; color:black;" href="/admin/leaveapplication"><i class="fa-solid fa-bars"></i>Leave Application</a>
+                  </li>
+                  <li class="list-group-item border-0">
+                      <a style="text-decoration:none; color:black;" href="/admin/employeeattendancereport"><i class="fa-solid fa-bars"></i>Employee Attendance Report</a>
+                  </li>
+                  <li class="list-group-item border-0">
+                      <a style="text-decoration:none; color:black;" href="/admin/openinglist"><i class="fa-solid fa-bars"></i>Opening List</a>
+                  </li>
+                  <li class="list-group-item border-0">
+                      <a style="text-decoration:none; color:black;" href="/admin/allenquiries"><i class="fa-solid fa-bars"></i>All Enquiries</a>
+                  </li>
+                  <li class="list-group-item border-0">
+                      <a style="text-decoration:none; color:black;" href="/admin/changepassword"><i class="fa-solid fa-bars"></i>Change Password</a>
+                  </li>
+                  <li class="list-group-item border-0">
+                      <a style="text-decoration:none; color:black;" href="/admin/logout"><i class="fa-solid fa-bars"></i>Logout</a>
+                  </li>
+
+              </ul>
+          </div>
+      </div>
+      @*End Menu*@
+
+
+
+      <div style="min-height:700px;">
+          @RenderBody()
+      </div>
+      <div class="row bg-dark bfooter text-light text-center border border-top border-light py-3">
+          <div class="col-sm-6">Developed By : <b class="text-mycolor">Er. Durgesh Gupta</b></div>
+          <div class="col-sm-6">
+              Copyright &copy; To : <b class="text-mycolor">Techpile Technology Pvt. Ltd.</b>
+          </div>
+
+      </div>
+  </body>
+</html>

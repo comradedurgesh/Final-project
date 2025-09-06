@@ -1,0 +1,49 @@
+﻿
+@{
+    ViewBag.Title = "Leaveapplication";
+    Layout = "~/Views/Shared/_EmployeeLayout.cshtml";
+}
+<form method="post" enctype="multipart/form-data">
+    <div class="container-fluid">
+        <div class="row py-2">
+            <div>
+                <div class="col-sm-12">
+                    <p class="fs-3 text-center">Apply For <b class="text-mycolor">Leave </b></p>
+                    <hr class="mx-auto w-30" />
+                    <!---Start Leave details-->
+                    <div class="col-sm-6 mt-3 shadow p-3 mb-5 bg-white rounded mx-auto">
+                        <h4 class="text-center">Leave Application</h4>
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control" id="floatingInput" name="subject" required placeholder="name@example.com">
+                            <label for="floatingInput">Leave Subject</label>
+                        </div>
+                        <div class="form-floating">
+                            <textarea class="form-control" name="details" required placeholder="Leave a comment here" id="floatingTextarea" style="height:200px; resize:none"></textarea>
+                            <label for="floatingTextarea">Leave Details</label>
+                        </div>
+
+                        <div class="form-floating mb-3">
+                            <input type="date" class="form-control" id="floatingInput" name="fromdate" required placeholder="name@example.com">
+                            <label for="floatingInput">From Date</label>
+                        </div>
+
+
+                        <div class="form-floating mb-3">
+                            <input type="date" class="form-control" id="floatingInput" name="todate" required placeholder="name@example.com">
+                            <label for="floatingInput">To Date</label>
+                        </div>
+                        <div class="form-floating mb-3">
+                            <input type="file" class="form-control" id="floatingInput" name="file" placeholder="name@example.com">
+                            <label for="floatingInput"> Attachment (If any)</label>
+                        </div>
+                        <input type="submit" class="btn btn-danger" value="Send Application" />
+
+
+                    </div>
+                    <!---Leave Deatails end-->
+
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
